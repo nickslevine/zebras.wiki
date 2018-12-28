@@ -14,5 +14,14 @@ jupyter lab
 ```
 3. In Jupyter Lab, create a new notebook using the JavaScript kernel. In a cell, run:
 ```javascript
+const z = require('zebras')
+const {jvl} = require('jvl')
 ```
 
+# Usage
+Load data from a csv file using `z.readCSV()`. Now you can manipulate and analyze it using zebras functions. 
+
+To visualize it, run `jvl()`, inputting a [vega-lite](https://vega.github.io/vega-lite/) spec, eg: 
+
+```javascript
+```
