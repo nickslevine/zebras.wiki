@@ -1,5 +1,3 @@
-# Zebras - Project Roadmap
-
 ## Objectives of zebras
 - Create an enjoyable-to-use alternative to pandas in JS so that we can accomplish more of the steps of our data projects - in particular, data manipulation/cleaning and analysis - without leaving the JS ecosystem. 
 - Accomplish this in a functional style
